@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head><title><%= room.name %></title></head>
+  <body>
+    <h1><%= room.name %></h1>
+    <p>Price: $<%= room.price %></p>
+    <form action="/book" method="post">
+      <input type="hidden" name="roomId" value="<%= room.id %>">
+      Name: <input name="name" required><br>
+      Date: <input type="date" name="date" required><br>
+      <button type="submit">Book</button>
+    </form>
+    <p><a href="/">Back</a></p>
+  </body>
+</html>

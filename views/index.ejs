@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+  <head><title>Hotel Booking</title></head>
+  <body>
+    <h1>Available Rooms</h1>
+    <ul>
+      <% rooms.forEach(r => { %>
+        <li><a href="/room/<%= r.id %>"><%= r.name %> - $<%= r.price %></a></li>
+      <% }) %>
+    </ul>
+  </body>
+</html>
